@@ -7,7 +7,7 @@ import Layout from "./components/layout";
 import { StoreProvider, action, createStore } from "easy-peasy";
 import { Provider } from "react-redux";
 import store from "./redux/store";
-import { CookiesProvider, withCookies } from "react-cookie";
+import { CookiesProvider } from "react-cookie";
 import AboutPage from "./pages/AboutPage";
 import Maintenance from "./pages/Maintenance";
 
@@ -77,4 +77,4 @@ function Routes() {
   );
 }
 
-export default withCookies(Routes);
+export default Routes;

@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from "react";
-import firebase from "firebase/app";
+import firebase from "firebase/compat/app";
 import "../styles/table-products.css";
 import Swal from "sweetalert2";
 import ProfileImg from "../images/default.jpg";

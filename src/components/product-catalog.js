@@ -1,9 +1,9 @@
 import React, { useState, useEffect, useRef } from "react";
 import Product from "../components/product-card";
-import firebase from "firebase/app";
+import firebase from "firebase/compat/app";
 import JumbotronNoProducts from "./jumbotron-no-products";
-import "firebase/database";
-import "firebase/firebase-storage";
+import "firebase/compat/database";
+import "firebase/compat/storage";
 import Loading from "./loading";
 import SideBar from "./side-bar";
 

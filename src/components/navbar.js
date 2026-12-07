@@ -1,10 +1,10 @@
 import React, { useState, useEffect } from "react";
 import "../styles/navbar.css";
 import Swal from "sweetalert2";
-import firebase from "firebase/app";
-import "firebase/database";
-import "firebase/firebase-storage";
-import "firebase/auth";
+import firebase from "firebase/compat/app";
+import "firebase/compat/database";
+import "firebase/compat/storage";
+import "firebase/compat/auth";
 import ProfileImg from "../images/default.jpg";
 import { Link } from "react-router-dom";
 import { useStoreActions } from "easy-peasy";

@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from "react";
 import CardCategory from "./card-category";
-import firebase from "firebase/app";
+import firebase from "firebase/compat/app";
 import Loading from "./loading";
 
 function CategorySelector(props) {

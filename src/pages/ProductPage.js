@@ -1,8 +1,8 @@
 import React, { useState, useEffect } from "react";
-import firebase from "firebase/app";
-import "firebase/database";
-import "firebase/firebase-storage";
-import "firebase/auth";
+import firebase from "firebase/compat/app";
+import "firebase/compat/database";
+import "firebase/compat/storage";
+import "firebase/compat/auth";
 import Loading from "../components/loading";
 import Carousel from "../components/carousel-product";
 import "../styles/ProductPage.css";

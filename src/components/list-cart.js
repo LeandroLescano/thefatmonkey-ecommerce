@@ -3,7 +3,7 @@ import { connect } from "react-redux";
 import modifyProduct from "../redux/actions/modifyProduct";
 import { bindActionCreators } from "redux";
 import $ from "jquery";
-import firebase from "firebase/app";
+import firebase from "firebase/compat/app";
 
 function ListCart(props) {
   const [number, setNumber] = useState(0);
